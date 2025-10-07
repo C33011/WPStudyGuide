@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layouts Template</title>
+    <link rel="stylesheet" href="responsive-template.css">
+</head>
+<body>
+    <header>
+        <h1>Responsive Layouts Study Guide</h1>
+        <nav>
+            <ul>
+                <li><a href="#flexbox">Flexbox</a></li>
+                <li><a href="#grid">Grid</a></li>
+                <li><a href="#media-queries">Media Queries</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Flexbox Section -->
+        <section id="flexbox">
+            <h2>Flexbox Layout</h2>
+            
+            <!-- TODO: Create a flex container with basic flex items -->
+            <div class="flex-container basic-flex">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+
+            <!-- TODO: Create a flex container with different justify-content values -->
+            <div class="flex-container justify-center">
+                <div class="flex-item">Center</div>
+                <div class="flex-item">Items</div>
+            </div>
+
+            <!-- TODO: Create a flex container with align-items demonstration -->
+            <div class="flex-container align-demo">
+                <div class="flex-item tall">Tall Item</div>
+                <div class="flex-item">Short</div>
+                <div class="flex-item">Regular</div>
+            </div>
+
+            <!-- TODO: Create flexible items with flex-grow, flex-shrink -->
+            <div class="flex-container flexible-items">
+                <div class="flex-item grow-2">Grow 2</div>
+                <div class="flex-item grow-1">Grow 1</div>
+                <div class="flex-item no-grow">No Grow</div>
+            </div>
+        </section>
+
+        <!-- Grid Section -->
+        <section id="grid">
+            <h2>CSS Grid Layout</h2>
+
+            <!-- TODO: Create a basic grid container -->
+            <div class="grid-container basic-grid">
+                <div class="grid-item">1</div>
+                <div class="grid-item">2</div>
+                <div class="grid-item">3</div>
+                <div class="grid-item">4</div>
+                <div class="grid-item">5</div>
+                <div class="grid-item">6</div>
+            </div>
+
+            <!-- TODO: Create a grid with named grid areas -->
+            <div class="grid-container layout-grid">
+                <header class="grid-header">Header</header>
+                <nav class="grid-nav">Nav</nav>
+                <main class="grid-main">Main Content</main>
+                <aside class="grid-sidebar">Sidebar</aside>
+                <footer class="grid-footer">Footer</footer>
+            </div>
+
+            <!-- TODO: Create a responsive grid with auto-fit -->
+            <div class="grid-container auto-grid">
+                <div class="grid-item">Auto 1</div>
+                <div class="grid-item">Auto 2</div>
+                <div class="grid-item">Auto 3</div>
+                <div class="grid-item">Auto 4</div>
+                <div class="grid-item">Auto 5</div>
+            </div>
+        </section>
+
+        <!-- Media Queries Section -->
+        <section id="media-queries">
+            <h2>Media Queries</h2>
+            
+            <!-- TODO: Create elements that change with media queries -->
+            <div class="responsive-container">
+                <div class="responsive-item">Responsive Item 1</div>
+                <div class="responsive-item">Responsive Item 2</div>
+                <div class="responsive-item">Responsive Item 3</div>
+                <div class="responsive-item">Responsive Item 4</div>
+            </div>
+
+            <div class="breakpoint-demo">
+                <p>This content changes based on screen size. Resize your browser to see the effect!</p>
+            </div>
+        </section>
+
+        <!-- Flexbox vs Grid Comparison -->
+        <section id="comparison">
+            <h2>Flexbox vs Grid Comparison</h2>
+            
+            <div class="comparison-container">
+                <div class="flex-example">
+                    <h3>Flexbox: One-Dimensional</h3>
+                    <!-- TODO: Add flex items that demonstrate 1D layout -->
+                </div>
+
+                <div class="grid-example">
+                    <h3>Grid: Two-Dimensional</h3>
+                    <!-- TODO: Add grid items that demonstrate 2D layout -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Responsive Layouts Study Guide</p>
+    </footer>
+</body>
+</html>

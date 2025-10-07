@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Basics Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .code-section {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        #output {
+            background-color: #f1f3f4;
+            border: 1px solid #dadce0;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 20px 0;
+            white-space: pre-wrap;
+            font-family: 'Courier New', monospace;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>JavaScript Basics Interactive Test</h1>
+    
+    <div class="code-section">
+        <h2>Test JavaScript Concepts</h2>
+        <p>Click the buttons below to test different JavaScript concepts. Check the browser console and output area for results.</p>
+        
+        <button onclick="testVariablesAndTypes()">Test Variables & Types</button>
+        <button onclick="testFunctions()">Test Functions</button>
+        <button onclick="testObjects()">Test Objects</button>
+        <button onclick="testArrayMethods()">Test Array Methods</button>
+        <button onclick="testIterators()">Test Iterators</button>
+        <button onclick="clearOutput()">Clear Output</button>
+    </div>
+    
+    <div id="output"></div>
+    
+    <div class="code-section">
+        <h3>Instructions for Practice:</h3>
+        <ol>
+            <li>Open the browser's developer tools (F12) to see console output</li>
+            <li>Edit <code>javascript-template.js</code> to practice coding</li>
+            <li>Use <code>javascript-complete.js</code> as reference</li>
+            <li>Run <code>npm test</code> to check your JavaScript knowledge</li>
+            <li>Try modifying the code and refresh this page to see changes</li>
+        </ol>
+    </div>
+
+    <script>
+        let outputElement = document.getElementById('output');
+        
+        function log(message) {
+            console.log(message);
+            outputElement.textContent += message + '\n';
+        }
+        
+        function clearOutput() {
+            outputElement.textContent = '';
+            console.clear();
+        }
+        
+        function testVariablesAndTypes() {
+            log('=== Testing Variables and Types ===');
+            
+            // Variables with different scopes
+            var varExample = 'I am var (function-scoped)';
+            let letExample = 'I am let (block-scoped)';
+            const constExample = 'I am const (block-scoped, immutable)';
+            
+            log(`var: ${varExample}`);
+            log(`let: ${letExample}`);
+            log(`const: ${constExample}`);
+            
+            // Types
+            log('\nJavaScript Types:');
+            log(`typeof 'string': ${typeof 'string'}`);
+            log(`typeof 42: ${typeof 42}`);
+            log(`typeof true: ${typeof true}`);
+            log(`typeof undefined: ${typeof undefined}`);
+            log(`typeof null: ${typeof null}`);
+            log(`typeof {}: ${typeof {}}`);
+            log(`typeof []: ${typeof []}`);
+            log(`typeof function(){}: ${typeof function(){}}`);
+            log(`Array.isArray([]): ${Array.isArray([])}`);
+            
+            log('\n' + '='.repeat(40));
+        }
+        
+        function testFunctions() {
+            log('=== Testing Functions ===');
+            
+            // Function declaration
+            function declarativeFunction(name) {
+                return `Hello, ${name}!`;
+            }
+            
+            // Function expression
+            const expressionFunction = function(a, b) {
+                return a + b;
+            };
+            
+            // Arrow functions
+            const arrowFunction = (x, y) => x * y;
+            const singleParam = num => num * num;
+            const implicitReturn = (a, b) => a - b;
+            
+            log(`Declarative function: ${declarativeFunction('World')}`);
+            log(`Expression function: ${expressionFunction(5, 3)}`);
+            log(`Arrow function: ${arrowFunction(4, 6)}`);
+            log(`Single param: ${singleParam(7)}`);
+            log(`Implicit return: ${implicitReturn(10, 3)}`);
+            
+            // Higher-order function
+            function higherOrder(data, callback) {
+                return callback(data.toUpperCase());
+            }
+            
+            const result = higherOrder('hello', (str) => `Processed: ${str}`);
+            log(`Higher-order function: ${result}`);
+            
+            log('\n' + '='.repeat(40));
+        }
+        
+        function testObjects() {
+            log('=== Testing Objects ===');
+            
+            const person = {
+                firstName: 'John',
+                lastName: 'Doe',
+                age: 30,
+                hobbies: ['reading', 'swimming'],
+                address: {
+                    city: 'New York',
+                    country: 'USA'
+                },
+                
+                getFullName: function() {
+                    return `${this.firstName} ${this.lastName}`;
+                },
+                
+                introduce() {
+                    return `Hi, I'm ${this.getFullName()}`;
+                }
+            };
+            
+            log(`Name (dot notation): ${person.firstName}`);
+            log(`Age (bracket notation): ${person['age']}`);
+            log(`City (nested): ${person.address.city}`);
+            log(`Full name method: ${person.getFullName()}`);
+            log(`Introduction: ${person.introduce()}`);
+            
+            // Dynamic property access
+            const prop = 'lastName';
+            log(`Dynamic access: ${person[prop]}`);
+            
+            // Add and delete properties
+            person.email = 'john@example.com';
+            log(`Added email: ${person.email}`);
+            
+            delete person.email;
+            log(`Email after deletion: ${person.email}`);
+            
+            log(`Object keys: ${Object.keys(person)}`);
+            
+            log('\n' + '='.repeat(40));
+        }
+        
+        function testArrayMethods() {
+            log('=== Testing Array Methods ===');
+            
+            const numbers = [1, 2, 3, 4, 5];
+            const names = ['Alice', 'Bob', 'Charlie'];
+            
+            // forEach
+            log('forEach results:');
+            numbers.forEach((num, index) => {
+                log(`  Index ${index}: ${num}`);
+            });
+            
+            // map
+            const doubled = numbers.map(num => num * 2);
+            log(`map (doubled): [${doubled.join(', ')}]`);
+            
+            // filter
+            const evenNumbers = numbers.filter(num => num % 2 === 0);
+            log(`filter (evens): [${evenNumbers.join(', ')}]`);
+            
+            // sort
+            const sortedNames = [...names].sort();
+            log(`sort (names): [${sortedNames.join(', ')}]`);
+            
+            // reduce
+            const sum = numbers.reduce((acc, num) => acc + num, 0);
+            log(`reduce (sum): ${sum}`);
+            
+            // Method chaining
+            const chainResult = numbers
+                .filter(num => num > 2)
+                .map(num => num * 3)
+                .reduce((sum, num) => sum + num, 0);
+            log(`chained methods result: ${chainResult}`);
+            
+            log('\n' + '='.repeat(40));
+        }
+        
+        function testIterators() {
+            log('=== Testing Iterators ===');
+            
+            const testArray = [10, 20, 30];
+            const testObject = { a: 1, b: 2, c: 3 };
+            
+            // for...in (for objects)
+            log('for...in over object:');
+            for (let key in testObject) {
+                log(`  ${key}: ${testObject[key]}`);
+            }
+            
+            // for...of (for arrays/iterables)
+            log('for...of over array:');
+            for (let value of testArray) {
+                log(`  Value: ${value}`);
+            }
+            
+            log('for...of over string:');
+            for (let char of 'Hi!') {
+                log(`  Char: ${char}`);
+            }
+            
+            log('\n' + '='.repeat(40));
+        }
+        
+        // Initial message
+        log('JavaScript Basics Interactive Test Ready!');
+        log('Click buttons above to test different concepts.');
+        log('Open Developer Tools (F12) for full console output.\n');
+    </script>
+</body>
+</html>

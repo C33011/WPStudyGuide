@@ -1,0 +1,259 @@
+/* Responsive layouts practice - flexbox, grid, media queries */
+
+/* base reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* flexbox practice */
+
+/* basic flex container - items in a row */
+.basic-flex {
+    /* add display: flex */
+    /* add gap between items */
+    
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* center items horizontally */
+.justify-center {
+    /* display: flex */
+    /* justify-content: center */
+    
+    background-color: #e9ecef;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* center items vertically */
+.align-demo {
+    /* display: flex */
+    /* TODO: Add align-items: center */
+    /* TODO: Add height: 150px */
+    
+    background-color: #dee2e6;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* Flexible items - demonstrate flex-grow */
+.flexible-items {
+    /* TODO: Add display: flex */
+    
+    background-color: #ced4da;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.grow-2 {
+    /* TODO: Add flex-grow: 2 */
+}
+
+.grow-1 {
+    /* TODO: Add flex-grow: 1 */
+}
+
+.no-grow {
+    /* TODO: Add flex-grow: 0 or flex: none */
+}
+
+/* Basic flex item styles */
+.flex-item {
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.flex-item.tall {
+    /* TODO: Add height for demonstration */
+}
+
+/* TODO: GRID EXERCISES */
+
+/* Basic grid - create a 3-column grid */
+.basic-grid {
+    /* TODO: Add display: grid */
+    /* TODO: Add grid-template-columns: repeat(3, 1fr) */
+    /* TODO: Add gap: 20px */
+    
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* Layout grid using grid areas */
+.layout-grid {
+    /* TODO: Add display: grid */
+    /* TODO: Add grid-template-columns: 200px 1fr 150px */
+    /* TODO: Add grid-template-rows: auto 1fr auto */
+    /* TODO: Add grid-template-areas: 
+        "header header header"
+        "nav main sidebar"  
+        "footer footer footer" */
+    /* TODO: Add gap: 10px */
+    
+    min-height: 300px;
+    background-color: #e9ecef;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.grid-header {
+    /* TODO: Add grid-area: header */
+}
+
+.grid-nav {
+    /* TODO: Add grid-area: nav */
+}
+
+.grid-main {
+    /* TODO: Add grid-area: main */
+}
+
+.grid-sidebar {
+    /* TODO: Add grid-area: sidebar */
+}
+
+.grid-footer {
+    /* TODO: Add grid-area: footer */
+}
+
+/* Auto-fit responsive grid */
+.auto-grid {
+    /* TODO: Add display: grid */
+    /* TODO: Add grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) */
+    /* TODO: Add gap: 20px */
+    
+    background-color: #dee2e6;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* Basic grid item styles */
+.grid-item {
+    background-color: #28a745;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Grid area specific styles */
+.grid-header, .grid-nav, .grid-main, .grid-sidebar, .grid-footer {
+    background-color: #17a2b8;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* TODO: MEDIA QUERIES EXERCISES */
+
+/* Base responsive container */
+.responsive-container {
+    /* TODO: Add display: flex or grid for mobile-first */
+    /* TODO: Add flex-direction: column for mobile */
+    
+    gap: 20px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.responsive-item {
+    background-color: #6f42c1;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* TODO: Add media query for tablets (768px and up) */
+/* @media (min-width: 768px) {
+    .responsive-container {
+        // Change to 2 columns
+    }
+    
+    .responsive-item {
+        // Adjust item styles for tablet
+    }
+} */
+
+/* TODO: Add media query for desktop (1024px and up) */
+/* @media (min-width: 1024px) {
+    .responsive-container {
+        // Change to 4 columns or different layout
+    }
+    
+    .responsive-item {
+        // Adjust item styles for desktop
+    }
+} */
+
+/* Breakpoint demonstration */
+.breakpoint-demo {
+    background-color: #ffc107;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* TODO: Add different styles for different screen sizes */
+/* Mobile styles (default) */
+.breakpoint-demo {
+    /* TODO: Add mobile-specific styles */
+}
+
+/* Tablet styles */
+/* @media (min-width: 768px) {
+    .breakpoint-demo {
+        // Add tablet-specific styles
+        // Change background color, font size, etc.
+    }
+} */
+
+/* Desktop styles */
+/* @media (min-width: 1024px) {
+    .breakpoint-demo {
+        // Add desktop-specific styles
+    }
+} */
+
+/* TODO: FLEXBOX VS GRID COMPARISON */
+
+.comparison-container {
+    /* TODO: Add display: flex or grid to show both examples side by side */
+    /* TODO: Add gap between examples */
+    
+    margin: 20px 0;
+}
+
+.flex-example {
+    /* TODO: Add flex: 1 to take half space */
+    
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.grid-example {
+    /* TODO: Add flex: 1 to take half space */
+    
+    background-color: #e9ecef;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* TODO: Add styles to demonstrate the difference between flexbox and grid */

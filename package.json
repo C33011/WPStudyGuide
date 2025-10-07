@@ -1,0 +1,24 @@
+{
+  "name": "web-programming-midterm-study",
+  "version": "1.0.0",
+  "description": "Midterm study workspace with tests",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "serve": "live-server --port=3000"
+  },
+  "keywords": ["html", "css", "javascript", "web-development", "study"],
+  "author": "Tate Matthews",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^29.0.0",
+    "live-server": "^1.2.2"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "setupFilesAfterEnv": ["<rootDir>/jest.setup.js"]
+  }
+}

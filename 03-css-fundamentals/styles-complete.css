@@ -1,0 +1,217 @@
+/* CSS Fundamentals - Complete Example */
+
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Element selectors */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+/* Class selectors */
+.container {
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.highlight {
+    background-color: yellow;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+.important {
+    font-weight: bold;
+    color: red;
+    border: 2px solid red;
+}
+
+/* ID selector */
+#unique-section {
+    background-color: lightblue;
+    padding: 20px;
+    margin: 20px 0;
+    border-left: 4px solid #007bff;
+}
+
+/* Descendant selectors */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+    background-color: #343a40;
+    border-radius: 5px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+/* More specific descendant selector */
+.sidebar ul li a {
+    color: green;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+/* Pseudo-classes */
+.btn {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #5a6268;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Multiple class selector */
+.btn.primary {
+    background-color: #007bff;
+}
+
+.btn.primary:hover {
+    background-color: #0056b3;
+}
+
+/* Pseudo-class selectors for list styling */
+.styled-list {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.styled-list li {
+    padding: 10px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.styled-list li:first-child {
+    font-weight: bold;
+    background-color: #e9ecef;
+}
+
+.styled-list li:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.styled-list li:last-child {
+    border-bottom: none;
+    border-radius: 0 0 5px 5px;
+}
+
+.styled-list li:hover {
+    background-color: #dee2e6;
+    cursor: pointer;
+}
+
+/* Box model demonstrations */
+.box-model-demo {
+    /* Content area */
+    width: 300px;
+    
+    /* Padding - space inside the border */
+    padding: 20px;
+    
+    /* Border - line around the padding and content */
+    border: 3px solid #007bff;
+    
+    /* Margin - space outside the border */
+    margin: 20px auto;
+    
+    /* Additional styling */
+    background-color: #f1f3f4;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.different-box {
+    /* Different box model values */
+    width: 250px;
+    padding: 15px 25px; /* top/bottom: 15px, left/right: 25px */
+    border: 2px dashed #28a745;
+    margin: 30px auto 10px; /* top: 30px, left/right: auto, bottom: 10px */
+    background-color: #d4edda;
+}
+
+/* Advanced selectors examples */
+
+/* Child combinator - direct children only */
+.interactive-section > .btn {
+    margin-right: 10px;
+}
+
+/* Adjacent sibling combinator - immediately following sibling */
+h1 + p {
+    font-style: italic;
+    color: #6c757d;
+}
+
+/* General sibling combinator - all following siblings */
+.container ~ .box-model-demo {
+    border-color: #dc3545;
+}
+
+/* Attribute selectors */
+input[type="text"] {
+    border: 2px solid #007bff;
+    padding: 8px;
+}
+
+a[href^="http"] {
+    color: #007bff;
+}
+
+a[href$=".pdf"] {
+    color: #dc3545;
+}
+
+/* Pseudo-elements */
+.box-model-demo::before {
+    content: "📦 ";
+    font-size: 1.2em;
+}
+
+.box-model-demo h3::after {
+    content: " ✨";
+    color: #ffc107;
+}

@@ -1,0 +1,56 @@
+/* CSS fundamentals practice - fill this stuff out */
+
+/* style all paragraphs */
+/* font-size: 16px and line-height: 1.5 */
+
+
+/* .highlight class */
+/* yellow background, 5px padding */
+
+
+/* .important class */
+/* bold and red text */
+
+
+/* #unique-section id */
+/* light blue background, 20px padding */
+
+
+/* links inside nav elements */
+/* no underline, blue text */
+
+
+/* links inside .sidebar */
+/* green text, italic */
+
+
+/* button hover effect */
+/* change background color, add smooth transition */
+
+
+/* first child of .styled-list */
+/* make it bold */
+
+
+/* even children of .styled-list */
+/* light gray background */
+
+
+/* .box-model-demo class */
+/* padding, border, margin, width - show off the box model */
+
+
+/* TODO: Box model - style "different-box" class */
+/* Use different padding, border, and margin values */
+
+
+/* TODO: Multiple class selector - style elements with both "btn" and "primary" classes */
+
+
+/* Additional selectors to practice:
+   - Child combinator (>)
+   - Adjacent sibling combinator (+)
+   - General sibling combinator (~)
+   - Attribute selectors
+   - Pseudo-elements (::before, ::after)
+*/

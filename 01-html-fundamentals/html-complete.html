@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Fundamentals - Complete Example</title>
+</head>
+<body>
+    <h1 id="main-title" class="page-title" data-section="header">HTML Fundamentals Study Guide</h1>
+    
+    <div class="container" style="max-width: 800px; margin: 0 auto;">
+        <p class="description">
+            HTML boilerplate is the standard structure every HTML document needs: 
+            DOCTYPE declaration, html element with lang attribute, head section with meta tags, 
+            and body section for content.
+        </p>
+        
+        <!-- Relative path example (create an images folder and add a sample image) -->
+        <img src="./images/sample.jpg" alt="Sample image using relative path" class="sample-image">
+        
+        <!-- Absolute path example (uncomment if you have an absolute URL) -->
+        <!-- <img src="https://via.placeholder.com/300x200" alt="Sample image using absolute path"> -->
+        
+        <a href="./pages/about.html" class="nav-link">Link to About Page (relative path)</a>
+        
+        <!-- Demonstrating common HTML attributes -->
+        <div id="attributes-demo" 
+             class="demo-section highlight" 
+             data-category="examples" 
+             data-priority="high"
+             style="padding: 20px; border: 1px solid #ccc; margin: 20px 0;">
+            
+            <h2>HTML Attributes Examples</h2>
+            <p>This div demonstrates multiple attributes:</p>
+            <ul>
+                <li><strong>id:</strong> "attributes-demo" - unique identifier</li>
+                <li><strong>class:</strong> "demo-section highlight" - CSS styling hooks</li>
+                <li><strong>data-*:</strong> custom data attributes for JavaScript</li>
+                <li><strong>style:</strong> inline CSS styling</li>
+            </ul>
+        </div>
+        
+        <!-- Different div arrangements -->
+        <div class="layout-examples">
+            <h2>Div Layout Examples</h2>
+            
+            <!-- Nested divs -->
+            <div class="outer-container">
+                <div class="inner-content">
+                    <div class="nested-item">Deeply nested content</div>
+                </div>
+            </div>
+            
+            <!-- Side-by-side divs -->
+            <div class="flex-container" style="display: flex; gap: 20px;">
+                <div class="flex-item" style="flex: 1; background: #f0f0f0; padding: 10px;">Column 1</div>
+                <div class="flex-item" style="flex: 1; background: #e0e0e0; padding: 10px;">Column 2</div>
+            </div>
+        </div>
+        
+        <!-- Semantic HTML alternatives to divs -->
+        <header class="page-header">
+            <h2>Semantic HTML Elements</h2>
+            <nav>
+                <ul>
+                    <li><a href="#section1">Section 1</a></li>
+                    <li><a href="#section2">Section 2</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <main class="main-content">
+            <section id="section1" class="content-section">
+                <h3>Section 1: Better than generic divs</h3>
+                <article class="article-content">
+                    <p>This article element provides semantic meaning.</p>
+                </article>
+            </section>
+            
+            <section id="section2" class="content-section">
+                <h3>Section 2: More semantic elements</h3>
+                <aside class="sidebar">
+                    <p>This aside contains supplementary information.</p>
+                </aside>
+            </section>
+        </main>
+        
+        <footer class="page-footer">
+            <p>&copy; 2025 HTML Study Guide</p>
+        </footer>
+    </div>
+</body>
+</html>

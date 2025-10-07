@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layouts Complete</title>
+    <link rel="stylesheet" href="responsive-complete.css">
+</head>
+<body>
+    <header>
+        <h1>Responsive Layouts Complete Example</h1>
+        <nav>
+            <ul>
+                <li><a href="#flexbox">Flexbox</a></li>
+                <li><a href="#grid">Grid</a></li>
+                <li><a href="#media-queries">Media Queries</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Flexbox Section -->
+        <section id="flexbox">
+            <h2>Flexbox Layout Examples</h2>
+            
+            <h3>Basic Flex Container</h3>
+            <div class="flex-container basic-flex">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+
+            <h3>Centered Items (justify-content: center)</h3>
+            <div class="flex-container justify-center">
+                <div class="flex-item">Center</div>
+                <div class="flex-item">Items</div>
+            </div>
+
+            <h3>Vertical Alignment (align-items: center)</h3>
+            <div class="flex-container align-demo">
+                <div class="flex-item tall">Tall Item</div>
+                <div class="flex-item">Short</div>
+                <div class="flex-item">Regular</div>
+            </div>
+
+            <h3>Flexible Items (flex-grow demonstration)</h3>
+            <div class="flex-container flexible-items">
+                <div class="flex-item grow-2">Grow 2x</div>
+                <div class="flex-item grow-1">Grow 1x</div>
+                <div class="flex-item no-grow">Fixed Size</div>
+            </div>
+        </section>
+
+        <!-- Grid Section -->
+        <section id="grid">
+            <h2>CSS Grid Layout Examples</h2>
+
+            <h3>Basic 3-Column Grid</h3>
+            <div class="grid-container basic-grid">
+                <div class="grid-item">1</div>
+                <div class="grid-item">2</div>
+                <div class="grid-item">3</div>
+                <div class="grid-item">4</div>
+                <div class="grid-item">5</div>
+                <div class="grid-item">6</div>
+            </div>
+
+            <h3>Layout Grid with Named Areas</h3>
+            <div class="grid-container layout-grid">
+                <header class="grid-header">Header Area</header>
+                <nav class="grid-nav">Navigation</nav>
+                <main class="grid-main">Main Content Area</main>
+                <aside class="grid-sidebar">Sidebar</aside>
+                <footer class="grid-footer">Footer Area</footer>
+            </div>
+
+            <h3>Auto-Responsive Grid (auto-fit)</h3>
+            <div class="grid-container auto-grid">
+                <div class="grid-item">Auto 1</div>
+                <div class="grid-item">Auto 2</div>
+                <div class="grid-item">Auto 3</div>
+                <div class="grid-item">Auto 4</div>
+                <div class="grid-item">Auto 5</div>
+            </div>
+        </section>
+
+        <!-- Media Queries Section -->
+        <section id="media-queries">
+            <h2>Media Queries & Responsive Design</h2>
+            
+            <h3>Responsive Container (Changes Layout by Screen Size)</h3>
+            <div class="responsive-container">
+                <div class="responsive-item">Responsive Item 1</div>
+                <div class="responsive-item">Responsive Item 2</div>
+                <div class="responsive-item">Responsive Item 3</div>
+                <div class="responsive-item">Responsive Item 4</div>
+            </div>
+
+            <div class="breakpoint-demo">
+                <p><strong>Breakpoint Indicator:</strong> This content changes color and text based on screen size. Resize your browser to see the effect!</p>
+                <p>📱 Mobile: Yellow | 📟 Tablet (768px+): Blue | 🖥️ Desktop (1024px+): Green</p>
+            </div>
+        </section>
+
+        <!-- Flexbox vs Grid Comparison -->
+        <section id="comparison">
+            <h2>Flexbox vs Grid: When to Use Which?</h2>
+            
+            <div class="comparison-container">
+                <div class="flex-example">
+                    <h3>🔄 Flexbox: One-Dimensional</h3>
+                    <ul>
+                        <li><strong>Best for:</strong> Navigation bars, button groups, centering content</li>
+                        <li><strong>Layout:</strong> Either row OR column direction</li>
+                        <li><strong>Control:</strong> Main axis (justify-content) and cross axis (align-items)</li>
+                        <li><strong>Use when:</strong> Items should grow/shrink or you need simple alignment</li>
+                    </ul>
+                </div>
+
+                <div class="grid-example">
+                    <h3>🏗️ Grid: Two-Dimensional</h3>
+                    <ul>
+                        <li><strong>Best for:</strong> Page layouts, card grids, complex arrangements</li>
+                        <li><strong>Layout:</strong> Both rows AND columns simultaneously</li>
+                        <li><strong>Control:</strong> Precise placement with grid areas and lines</li>
+                        <li><strong>Use when:</strong> You need complex layouts or precise positioning</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="background-color: #fff3cd; border: 1px solid #ffeaa7; padding: 20px; border-radius: 8px; margin-top: 20px;">
+                <h4>💡 Pro Tip: You Can Combine Them!</h4>
+                <p>Use Grid for overall page layout, then use Flexbox within grid items for internal component alignment. They work great together!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Responsive Layouts Study Guide - Resize your browser window to see responsive behavior!</p>
+    </footer>
+</body>
+</html>

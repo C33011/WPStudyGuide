@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms Complete Example</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        form { margin-bottom: 40px; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input, textarea, select { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; }
+        input[type="radio"], input[type="checkbox"] { width: auto; margin-right: 5px; }
+        .radio-group, .checkbox-group { display: flex; gap: 15px; }
+        button { padding: 10px 20px; margin-right: 10px; cursor: pointer; }
+        .submit-btn { background: #007bff; color: white; border: none; border-radius: 4px; }
+        .reset-btn { background: #6c757d; color: white; border: none; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>HTML Forms - Data Collection Examples</h1>
+    
+    <!-- Basic Contact Form -->
+    <form id="contact-form" action="/submit-contact" method="POST">
+        <h2>Contact Form</h2>
+        
+        <div class="form-group">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+        </div>
+        
+        <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Enter your message here..."></textarea>
+        </div>
+        
+        <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+    
+    <!-- Registration Form with Various Input Types -->
+    <form id="registration-form" action="/register" method="POST" enctype="multipart/form-data">
+        <h2>Registration Form</h2>
+        
+        <div class="form-group">
+            <label for="first-name">First Name:</label>
+            <input type="text" id="first-name" name="firstName" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="last-name">Last Name:</label>
+            <input type="text" id="last-name" name="lastName" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" minlength="8" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" name="confirmPassword" minlength="8" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="birth-date">Date of Birth:</label>
+            <input type="date" id="birth-date" name="birthDate" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="13" max="120" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Gender:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="other"> Other</label>
+                <label><input type="radio" name="gender" value="prefer-not-to-say"> Prefer not to say</label>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label>Interests:</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="interests" value="programming"> Programming</label>
+                <label><input type="checkbox" name="interests" value="design"> Design</label>
+                <label><input type="checkbox" name="interests" value="music"> Music</label>
+                <label><input type="checkbox" name="interests" value="sports"> Sports</label>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="country">Country:</label>
+            <select id="country" name="country" required>
+                <option value="">Select your country</option>
+                <option value="us">United States</option>
+                <option value="ca">Canada</option>
+                <option value="uk">United Kingdom</option>
+                <option value="de">Germany</option>
+                <option value="fr">France</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="profile-picture">Profile Picture:</label>
+            <input type="file" id="profile-picture" name="profilePicture" accept="image/*">
+        </div>
+        
+        <button type="submit" class="submit-btn">Register</button>
+        <button type="reset" class="reset-btn">Clear Form</button>
+    </form>
+    
+    <!-- Feedback Form with Advanced Input Types -->
+    <form id="feedback-form" action="/feedback" method="POST">
+        <h2>Feedback Form</h2>
+        
+        <div class="form-group">
+            <label for="rating">Rating (1-10):</label>
+            <input type="range" id="rating" name="rating" min="1" max="10" value="5" oninput="document.getElementById('rating-value').textContent = this.value">
+            <span>Current rating: <span id="rating-value">5</span></span>
+        </div>
+        
+        <div class="form-group">
+            <label for="favorite-color">Favorite Color:</label>
+            <input type="color" id="favorite-color" name="favoriteColor" value="#ff0000">
+        </div>
+        
+        <div class="form-group">
+            <label for="website">Your Website:</label>
+            <input type="url" id="website" name="website" placeholder="https://example.com">
+        </div>
+        
+        <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890">
+        </div>
+        
+        <div class="form-group">
+            <label for="search-term">Search:</label>
+            <input type="search" id="search-term" name="searchTerm" placeholder="Enter search term">
+        </div>
+        
+        <!-- Hidden input field -->
+        <input type="hidden" name="formVersion" value="2.1">
+        <input type="hidden" name="timestamp" value="">
+        
+        <button type="submit" class="submit-btn">Submit Feedback</button>
+    </form>
+    
+    <script>
+        // Set timestamp when form loads
+        document.querySelector('input[name="timestamp"]').value = new Date().toISOString();
+        
+        // Form validation example
+        document.getElementById('registration-form').addEventListener('submit', function(e) {
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirm-password').value;
+            
+            if (password !== confirmPassword) {
+                e.preventDefault();
+                alert('Passwords do not match!');
+            }
+        });
+    </script>
+</body>
+</html>
